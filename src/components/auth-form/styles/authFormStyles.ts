@@ -1,0 +1,30 @@
+export const authFormStyles = {
+   input: {
+      width: "466px",
+      height: "40px",
+      opacity: "1",
+      borderRadius: "8px",
+      fontWeight: "400",
+      fontSize: "14px",
+      lineHeight: "20px",
+      letterSpacing: "0px",
+      verticalAlign: "middle",
+   } as const,
+   button: {
+      textTransform: "none",
+      padding: "8px",
+      fontFamily: "Inter",
+      fontWeight: "500",
+      fontSize: "16px",
+      lineHeight: "24px",
+   } as const,
+   link: {
+      fontFamily: "Inter",
+      fontWeight: "500",
+      fontSize: "16px",
+      lineHeight: "24px",
+      verticalAlign: "middle",
+      color: "#c06ecc",
+      textAlign: "center",
+   } as const,
+};

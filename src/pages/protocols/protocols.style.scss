@@ -1,0 +1,14 @@
+.container {
+   display: flex;
+   justify-content: center;
+   padding: 30px;
+   flex-direction: column;
+   text-align: center;
+   &__title {
+      padding: 20px;
+      font-size: 30px;
+   }
+   &__paragraph {
+      font-size: 20px;
+   }
+}

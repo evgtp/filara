@@ -1,0 +1,62 @@
+export const styleAddSeminars = {
+   box: {
+      background: "white",
+      display: "flex",
+      flexDirection: "column",
+      gap: "16px",
+      width: "640px",
+      height: "100%",
+      "& .MuiTextField-root": {
+         m: 1,
+         width: "25ch",
+      },
+   } as const,
+   boxButton: {
+      padding: "26.5px 40px",
+      display: "flex",
+      gap: "16px",
+      borderBottom: " 1px solid #D0D3DA",
+   },
+   buttonDelete: {
+      border: " 1px solid #D0D3DA",
+      fontFamily: "Inter",
+      fontWeight: 500,
+      fontSize: "16px",
+      lineHeight: "24px",
+      boxShadow: "none",
+      background: "#FFFFFF",
+      color: "#37393D",
+      width: "50%",
+      textTransform: "none",
+      height: "48px",
+   } as const,
+   buttonSave: {
+      border: "1px solid #BD68CA",
+      fontFamily: "Inter",
+      fontWeight: 500,
+      fontSize: "16px",
+      lineHeight: "24px",
+      boxShadow: "none",
+      background: "#C06ECC",
+      width: "50%",
+      textTransform: "none",
+      height: "48px",
+   } as const,
+   inputBox: {
+      display: "flex",
+      flexDirection: "column",
+      padding: "0 40px",
+      gap: "8px",
+   } as const,
+   button: {
+      width: "100%",
+   } as const,
+   input: {
+      height: "40px",
+      div: {
+         height: "40px",
+         textTransform: "lowercase",
+         alignItems: "center",
+      },
+   },
+};

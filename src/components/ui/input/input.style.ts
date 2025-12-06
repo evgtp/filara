@@ -1,0 +1,42 @@
+export const styleInput = {
+   formHelper: {
+      color: "#DF0000",
+      paddingLeft: "15px",
+      width: "466px",
+   } as const,
+   formHelperText: {
+      color: "#DF0000",
+      paddingLeft: "15px",
+   } as const,
+   button: {
+      border: "1px solid #D0D3DA",
+      boxShadow: "none",
+      background: "#FFFFFF",
+      color: "#737680",
+      textTransform: "none",
+      fontFamily: "Inter",
+      fontWeight: 400,
+      fontSize: "14px",
+      lineHeight: "20px",
+      letterSpacing: "0px",
+      verticalAlign: "middle",
+      display: "flex",
+      justifyContent: "space-between",
+      width: "100%",
+      height: "40px",
+      overflow: "hidden",
+   } as const,
+   inputFile: { display: "none" } as const,
+   tableCellPreviews: {
+      position: "relative",
+      width: 120,
+   } as const,
+   label: {
+      color: "#37393D",
+      fontFamily: "Inter",
+      fontWeight: 500,
+      fontSize: "14px",
+      lineHeight: "24px",
+      padding: "8px 0 4px 0",
+   } as const,
+};

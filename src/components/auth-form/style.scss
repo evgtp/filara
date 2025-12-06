@@ -1,0 +1,41 @@
+.modal-block__auth-block {
+   display: flex;
+   flex-direction: column;
+   padding: 32px 24px;
+   background: #ffffff;
+   gap: 24px;
+
+   box-shadow: 0px 4px 8px 0px #4c5d704d;
+
+   .modal-block__auth-title {
+      font-weight: 500;
+      font-style: Medium;
+      font-size: 24px;
+      line-height: 100%;
+      letter-spacing: 0px;
+   }
+   .modal-auth__content {
+      .modal-auth__form {
+         display: flex;
+         flex-direction: column;
+         gap: 12px;
+
+         .form__button-block {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 12px;
+         }
+         .form__link {
+            font-family: Inter;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 24px;
+            letter-spacing: 0px;
+            vertical-align: middle;
+            color: #c06ecc;
+            text-align: center;
+         }
+      }
+   }
+}

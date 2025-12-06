@@ -1,0 +1,27 @@
+import { styled } from "@mui/material/styles";
+import MuiAppBar, {
+   type AppBarProps as MuiAppBarProps,
+} from "@mui/material/AppBar";
+interface AppBarProps extends MuiAppBarProps {
+   open?: boolean;
+}
+
+export const AppBar = styled(MuiAppBar, {
+   shouldForwardProp: (prop) => prop !== "open",
+})<AppBarProps>(({ theme }) => ({
+   transition: theme.transitions.create(["width", "margin"], {
+      easing: theme.transitions.easing.sharp,
+      duration: theme.transitions.duration.leavingScreen,
+   }),
+   variants: [
+      {
+         props: ({ open }) => open,
+         style: {
+            transition: theme.transitions.create(["width", "margin"], {
+               easing: theme.transitions.easing.sharp,
+               duration: theme.transitions.duration.enteringScreen,
+            }),
+         },
+      },
+   ],
+}));
